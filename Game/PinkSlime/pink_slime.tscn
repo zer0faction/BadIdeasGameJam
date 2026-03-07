@@ -1,0 +1,104 @@
+[gd_scene load_steps=14 format=3 uid="uid://ymh25dyb1i51"]
+
+[ext_resource type="Script" uid="uid://bhutdnus8q433" path="res://Game/PinkSlime/PinkSlime.cs" id="1_a3xo5"]
+[ext_resource type="Texture2D" uid="uid://bilp1tmj1oq7g" path="res://Game/PinkSlime/PinkSlimeAnimated-Sheet.png" id="1_wc12v"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a3xo5"]
+atlas = ExtResource("1_wc12v")
+region = Rect2(56, 0, 56, 56)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oeah5"]
+atlas = ExtResource("1_wc12v")
+region = Rect2(112, 0, 56, 56)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_af5ug"]
+atlas = ExtResource("1_wc12v")
+region = Rect2(168, 0, 56, 56)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1ov25"]
+atlas = ExtResource("1_wc12v")
+region = Rect2(224, 0, 56, 56)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xdb56"]
+atlas = ExtResource("1_wc12v")
+region = Rect2(280, 0, 56, 56)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_munx4"]
+atlas = ExtResource("1_wc12v")
+region = Rect2(336, 0, 56, 56)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7f3oq"]
+atlas = ExtResource("1_wc12v")
+region = Rect2(392, 0, 56, 56)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vjie8"]
+atlas = ExtResource("1_wc12v")
+region = Rect2(448, 0, 56, 56)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cbybc"]
+atlas = ExtResource("1_wc12v")
+region = Rect2(504, 0, 56, 56)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ghvq8"]
+animations = [{
+"frames": [{
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_a3xo5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oeah5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_af5ug")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1ov25")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xdb56")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_munx4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7f3oq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vjie8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cbybc")
+}],
+"loop": false,
+"name": &"Spawn",
+"speed": 8.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hqwdr"]
+size = Vector2(20, 19)
+
+[node name="PinkSlime" type="CharacterBody2D" node_paths=PackedStringArray("_sprite")]
+top_level = true
+z_as_relative = false
+y_sort_enabled = true
+collision_layer = 0
+collision_mask = 0
+script = ExtResource("1_a3xo5")
+_sprite = NodePath("AnimatedSprite2D")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+z_as_relative = false
+y_sort_enabled = true
+sprite_frames = SubResource("SpriteFrames_ghvq8")
+animation = &"Idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+z_as_relative = false
+y_sort_enabled = true
+position = Vector2(0, 6.5)
+shape = SubResource("RectangleShape2D_hqwdr")

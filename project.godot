@@ -11,9 +11,21 @@ config_version=5
 [application]
 
 config/name="BadIdeasGameJam"
-config/features=PackedStringArray("4.4", "Forward Plus")
+run/main_scene="uid://cwjo2rs4jy8ym"
+config/features=PackedStringArray("4.4", "C#", "Forward Plus")
 config/icon="res://icon.svg"
+
+[display]
+
+window/size/viewport_width=640
+window/size/viewport_height=360
+window/size/mode=3
+window/stretch/mode="viewport"
 
 [dotnet]
 
 project/assembly_name="BadIdeasGameJam"
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0
