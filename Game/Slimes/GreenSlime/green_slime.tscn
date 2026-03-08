@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://ch6aqnf37mt35"]
+
+[ext_resource type="Script" uid="uid://7r72gokwrcf" path="res://Game/Slimes/Slime.cs" id="1_kmrfa"]
+[ext_resource type="SpriteFrames" uid="uid://drtpl8llunw1w" path="res://Game/Slimes/GreenSlime/GreenSlime.tres" id="1_ubr0a"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kmrfa"]
+
+[node name="GreenSlime" type="CharacterBody2D" node_paths=PackedStringArray("_sprite")]
+collision_mask = 0
+script = ExtResource("1_kmrfa")
+_sprite = NodePath("AnimatedSprite2D")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -16)
+sprite_frames = ExtResource("1_ubr0a")
+animation = &"Idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -10)
+shape = SubResource("RectangleShape2D_kmrfa")

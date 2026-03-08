@@ -1,28 +1,31 @@
 [gd_scene load_steps=6 format=3 uid="uid://cwjo2rs4jy8ym"]
 
-[ext_resource type="PackedScene" uid="uid://ymh25dyb1i51" path="res://Game/PinkSlime/pink_slime.tscn" id="1_vrr3t"]
+[ext_resource type="PackedScene" uid="uid://ch6aqnf37mt35" path="res://Game/Slimes/GreenSlime/green_slime.tscn" id="1_ghvq8"]
+[ext_resource type="PackedScene" uid="uid://yopv0gnj5j0c" path="res://Game/Slimes/PinkSlime/pink_slime.tscn" id="1_vrr3t"]
 [ext_resource type="PackedScene" uid="uid://si4npec3folp" path="res://Game/SlimeSpawner/slime_spawner.tscn" id="2_iv3md"]
 [ext_resource type="Script" uid="uid://nsdcusww7sev" path="res://Game/SlimeSpawner/SlimeSpawner.cs" id="3_37esa"]
-[ext_resource type="PackedScene" uid="uid://bet2iy2hvq0w8" path="res://Game/PurpleSlime/purple_slime.tscn" id="4_37esa"]
-[ext_resource type="PackedScene" uid="uid://b74smues6b4rv" path="res://Game/GreenSlime/GreenSlime.tscn" id="5_jxerj"]
+[ext_resource type="PackedScene" uid="uid://dul522p4ne6xk" path="res://Game/Slimes/PurpleSlime/purple_slime.tscn" id="4_37esa"]
 
 [node name="Game" type="Node"]
 
 [node name="Render" type="Node2D" parent="."]
-z_index = -1
 y_sort_enabled = true
 
 [node name="Camera2D" type="Camera2D" parent="Render"]
+z_as_relative = false
 y_sort_enabled = true
 
 [node name="SlimeSpawnerPink" parent="." instance=ExtResource("2_iv3md")]
+y_sort_enabled = true
 script = ExtResource("3_37esa")
 _slimePackedScene = ExtResource("1_vrr3t")
 
 [node name="SlimeSpawnerPurple" parent="." instance=ExtResource("2_iv3md")]
+y_sort_enabled = true
 script = ExtResource("3_37esa")
 _slimePackedScene = ExtResource("4_37esa")
 
 [node name="SlimeSpawnerGreen" parent="." instance=ExtResource("2_iv3md")]
+y_sort_enabled = true
 script = ExtResource("3_37esa")
-_slimePackedScene = ExtResource("5_jxerj")
+_slimePackedScene = ExtResource("1_ghvq8")

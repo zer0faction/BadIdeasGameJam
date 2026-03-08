@@ -1,0 +1,84 @@
+[gd_resource type="SpriteFrames" load_steps=11 format=3 uid="uid://dfxboadbbvd8q"]
+
+[ext_resource type="Texture2D" uid="uid://bvnu5tplsil5k" path="res://Game/Slimes/PurpleSlime/PurpleSlimeAnimated-Sheet.png" id="1_int36"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_int36"]
+atlas = ExtResource("1_int36")
+region = Rect2(0, 0, 42, 42)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_51ar5"]
+atlas = ExtResource("1_int36")
+region = Rect2(168, 0, 42, 42)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1jtuu"]
+atlas = ExtResource("1_int36")
+region = Rect2(210, 0, 42, 42)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_flxi7"]
+atlas = ExtResource("1_int36")
+region = Rect2(252, 0, 42, 42)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k01u8"]
+atlas = ExtResource("1_int36")
+region = Rect2(294, 0, 42, 42)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ki1ux"]
+atlas = ExtResource("1_int36")
+region = Rect2(0, 0, 42, 42)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p5avu"]
+atlas = ExtResource("1_int36")
+region = Rect2(42, 0, 42, 42)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_og111"]
+atlas = ExtResource("1_int36")
+region = Rect2(84, 0, 42, 42)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vkuh6"]
+atlas = ExtResource("1_int36")
+region = Rect2(126, 0, 42, 42)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_int36")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_51ar5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1jtuu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_flxi7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k01u8")
+}],
+"loop": false,
+"name": &"Spawn",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ki1ux")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p5avu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_og111")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vkuh6")
+}],
+"loop": true,
+"name": &"Walk",
+"speed": 8.0
+}]

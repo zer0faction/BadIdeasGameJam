@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b7bx70oxtuuik"
-path="res://.godot/imported/GreenSlimeAnimated-Sheet.png-26c132379420afbeca23b05c73e03420.ctex"
+uid="uid://bilp1tmj1oq7g"
+path="res://.godot/imported/PinkSlimeAnimated-Sheet.png-3d20616f0991e3a51be5cf050f7d8d03.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Game/GreenSlime/GreenSlimeAnimated-Sheet.png"
-dest_files=["res://.godot/imported/GreenSlimeAnimated-Sheet.png-26c132379420afbeca23b05c73e03420.ctex"]
+source_file="res://Game/Slimes/PinkSlime/PinkSlimeAnimated-Sheet.png"
+dest_files=["res://.godot/imported/PinkSlimeAnimated-Sheet.png-3d20616f0991e3a51be5cf050f7d8d03.ctex"]
 
 [params]
 

@@ -26,15 +26,15 @@ public partial class SlimeSpawner : Node2D
 
     private void SpawnSlime()
     {
-        var slimeInstance = (PinkSlime)_slimePackedScene.Instantiate();
+        var slimeInstance = (Slime)_slimePackedScene.Instantiate();
 
         var randomXSpawnPosGlobal = StaticHelperClass.GetFloatBetween(-XSpawnPosition, XSpawnPosition);
         var randomYSpawnPosGlobal = StaticHelperClass.GetFloatBetween(-YSpawnPosition, YSpawnPosition);
 
         var spawnPos = new Vector2(randomXSpawnPosGlobal, randomYSpawnPosGlobal);
 
-        slimeInstance.SpawnSlime(spawnPos);
+        slimeInstance.OnSpawn(spawnPos);
 
-        GetTree().Root.GetNode<Node>("Game/").AddChild(slimeInstance);
+        GetTree().Root.GetNode<Node>("Game/Render/").AddChild(slimeInstance);
     }
 }
